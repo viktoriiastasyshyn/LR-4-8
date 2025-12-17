@@ -1,0 +1,602 @@
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Редаговано іграшку: BMW-X
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Додано іграшку: Ауді, ціна: 300.0
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Пошук іграшок у діапазоні: 50.0 - 150.0 грн
+лист. 20, 2025 6:01:42 ПП main.LoggerService info
+INFO: Пошук іграшок за ціною: 50.0 - 150.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Виведено допомогу (help)
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Збережено у файл: test_gameroom.txt
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Показано всі іграшки (1 шт.)
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 500.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Показаний залишок бюджету: 400.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: Audi, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Показана загальна вартість: 300.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: name
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Сортування за назвою
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: test_gameroom.txt
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 5000.0 та кількістю 1
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService warning
+WARNING: Спроба додати іграшку, коли досягнуто максимум: 1
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 50.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService warning
+WARNING: Недостатньо бюджету для іграшки Форд
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: Барбі, ціна: 150.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 2000.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 300.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: price
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Видалено іграшку: Nike
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:01:43 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:14 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:14 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:14 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:14 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Редаговано іграшку: BMW-X
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Audi, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Показана загальна вартість: 300.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: name
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Сортування за назвою
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Ауді, ціна: 300.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Пошук іграшок у діапазоні: 50.0 - 150.0 грн
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Пошук іграшок за ціною: 50.0 - 150.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 5000.0 та кількістю 1
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService warning
+WARNING: Спроба додати іграшку, коли досягнуто максимум: 1
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 50.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService warning
+WARNING: Недостатньо бюджету для іграшки Форд
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Барбі, ціна: 150.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 2000.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 300.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: price
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Видалено іграшку: Nike
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Збережено у файл: test_gameroom.txt
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Показано всі іграшки (1 шт.)
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: test_gameroom.txt
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 500.0 та кількістю 10
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Показаний залишок бюджету: 400.0
+лист. 20, 2025 6:03:15 ПП main.LoggerService info
+INFO: Виведено допомогу (help)
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Редаговано іграшку: BMW-X
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Audi, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Показана загальна вартість: 300.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: name
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Сортування за назвою
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Ауді, ціна: 300.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Пошук іграшок у діапазоні: 50.0 - 150.0 грн
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Пошук іграшок за ціною: 50.0 - 150.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Видалено іграшку: BMW
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 5000.0 та кількістю 1
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService warning
+WARNING: Спроба додати іграшку, коли досягнуто максимум: 1
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 50.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService warning
+WARNING: Недостатньо бюджету для іграшки Форд
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Барбі, ціна: 150.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 2000.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: B, ціна: 300.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: A, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Сортування виконано за параметром: price
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Видалено іграшку: Nike
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 5
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Збережено у файл: test_gameroom.txt
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Показано всі іграшки (1 шт.)
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: test_gameroom.txt
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: Nike, ціна: 200.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: test_gameroom.txt
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 500.0 та кількістю 10
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Додано іграшку: BMW, ціна: 100.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Показаний залишок бюджету: 400.0
+лист. 20, 2025 6:04:17 ПП main.LoggerService info
+INFO: Виведено допомогу (help)
+лист. 20, 2025 6:05:27 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 20, 2025 6:05:36 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 20, 2025 6:05:36 ПП main.LoggerService warning
+WARNING: Файл не знайдено: 444
+лист. 20, 2025 6:05:53 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 5
+лист. 20, 2025 6:12:29 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 20, 2025 6:12:57 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 44
+лист. 20, 2025 6:13:14 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:19:34 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:19:47 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 66
+лист. 22, 2025 5:23:40 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:23:48 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 5
+лист. 22, 2025 5:26:51 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:27:00 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 111
+лист. 22, 2025 5:29:13 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:29:21 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 444
+лист. 22, 2025 5:29:58 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:35:50 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:35:50 ПП main.LoggerService error
+SEVERE: Test email | Test exception
+лист. 22, 2025 5:36:59 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:36:59 ПП main.LoggerService error
+SEVERE: Test email | Test exception
+лист. 22, 2025 5:37:37 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:37:37 ПП main.LoggerService error
+SEVERE: Test email | Test exception
+лист. 22, 2025 5:38:44 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:38:44 ПП main.LoggerService error
+SEVERE: Test email | Test exception
+лист. 22, 2025 5:39:45 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:39:57 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 555
+лист. 22, 2025 5:50:16 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:50:25 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 444
+лист. 22, 2025 5:54:00 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 5:54:08 ПП main.LoggerService error
+SEVERE: Введено невірний тип іграшки: 44445 | Невірний тип: 44445
+лист. 22, 2025 5:58:58 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:00:27 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:00:33 ПП main.LoggerService warning
+WARNING: Спроба редагувати неіснуючу іграшку: 44445
+лист. 22, 2025 6:01:45 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:02:18 ПП main.LoggerService warning
+WARNING: Недостатньо бюджету для іграшки 444
+лист. 22, 2025 6:02:18 ПП main.LoggerService warning
+WARNING: Не вдалося додати іграшку: 444
+лист. 22, 2025 6:12:47 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:12:47 ПП main.LoggerService info
+INFO: Програма запущена
+лист. 22, 2025 6:12:57 ПП main.LoggerService warning
+WARNING: Користувач вибрав неіснуючий пункт меню: 12
+лист. 22, 2025 6:15:23 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:15:23 ПП main.LoggerService info
+INFO: Програма запущена
+лист. 22, 2025 6:15:25 ПП main.LoggerService warning
+WARNING: Користувач вибрав неіснуючий пункт меню: 12
+лист. 22, 2025 6:16:44 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:16:44 ПП main.LoggerService info
+INFO: Програма запущена
+лист. 22, 2025 6:16:56 ПП main.LoggerService info
+INFO: Збережено GameRoom у файл: ллллллллллд
+лист. 22, 2025 6:16:56 ПП main.LoggerService info
+INFO: Збережено у файл: ллллллллллд
+лист. 22, 2025 6:17:16 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 22, 2025 6:17:16 ПП main.LoggerService warning
+WARNING: Файл не знайдено: 4545
+лист. 22, 2025 6:17:16 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: 4545
+лист. 22, 2025 6:18:38 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+лист. 22, 2025 6:18:38 ПП main.LoggerService info
+INFO: Програма запущена
+лист. 22, 2025 6:18:45 ПП main.LoggerService error
+SEVERE: Помилка запису у файл: C:\Windows\System32\file.txt | C:\Windows\System32\file.txt (Access is denied)
+лист. 22, 2025 6:18:57 ПП main.LoggerService info
+INFO: Збережено у файл: C:\Windows\System32\file.txt
+лист. 22, 2025 6:18:57 ПП main.LoggerService warning
+WARNING: Користувач ввів некоректний вибір: 
+лист. 22, 2025 6:18:57 ПП main.LoggerService warning
+WARNING: Користувач ввів некоректний вибір: 
+лист. 22, 2025 6:18:57 ПП main.LoggerService warning
+WARNING: Користувач ввів некоректний вибір: 
+лист. 22, 2025 6:19:42 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+лист. 22, 2025 6:19:42 ПП main.LoggerService warning
+WARNING: Файл не знайдено: nonexistent.txt
+лист. 22, 2025 6:19:42 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: nonexistent.txt
+лист. 22, 2025 6:20:37 ПП main.LoggerService info
+INFO: Вибрано тип іграшки: 555555
+лист. 22, 2025 6:20:44 ПП main.LoggerService warning
+WARNING: Введено невірний тип іграшки: 555555
+груд. 08, 2025 1:10:22 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+груд. 08, 2025 1:10:22 ПП main.LoggerService info
+INFO: Програма запущена
+груд. 08, 2025 1:11:15 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+груд. 08, 2025 1:11:15 ПП main.LoggerService info
+INFO: Програма запущена
+груд. 08, 2025 1:11:28 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+груд. 08, 2025 1:11:28 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|Трактор;5;50,55;medium;6;пластик | For input string: "50,55"
+груд. 08, 2025 1:11:33 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:33 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|Підйомник Кран;3;24,98;large;5;пластик | For input string: "24,98"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|BMW;10;85,99;small;10;металева | For input string: "85,99"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Барбі;7;64,87;medium;8;пластик;3 | For input string: "64,87"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Ельза;0;28,99;medium;7;тканина;0 | For input string: "28,99"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Фея;5;45,78;medium;8;пластик;1 | For input string: "45,78"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Ball|Надувний м'яч;0;50,00;large;8;51,00;плавання | For input string: "50,00"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Ball|Футбольний м'яч;5;78,00;medium;8;55,00;футбол | For input string: "78,00"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Cube|Розумні кубики;0;25,44;medium;4;10 | For input string: "25,44"
+груд. 08, 2025 1:11:38 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:11:38 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: gameroom.txt
+груд. 08, 2025 1:11:38 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: gameroom.txt
+груд. 08, 2025 1:57:22 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+груд. 08, 2025 1:57:22 ПП main.LoggerService info
+INFO: Програма запущена
+груд. 08, 2025 1:57:29 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+груд. 08, 2025 1:57:29 ПП main.LoggerService warning
+WARNING: Файл не знайдено: n
+груд. 08, 2025 1:57:29 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: n
+груд. 08, 2025 1:57:36 ПП main.LoggerService info
+INFO: Вибрано тип іграшки: 1
+груд. 08, 2025 1:57:50 ПП main.LoggerService info
+INFO: Додано іграшку: 1, ціна: 1.0
+груд. 08, 2025 1:57:50 ПП main.LoggerService info
+INFO: Іграшку успішно додано: 1
+груд. 08, 2025 1:57:57 ПП main.LoggerService info
+INFO: Показано всі іграшки (1 шт.)
+груд. 08, 2025 1:58:36 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 20
+груд. 08, 2025 1:58:36 ПП main.LoggerService info
+INFO: Програма запущена
+груд. 08, 2025 1:58:41 ПП main.LoggerService info
+INFO: Створено GameRoom з бюджетом 1000.0 та кількістю 1000
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|Трактор;5;50,55;medium;6;пластик | For input string: "50,55"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|Підйомник Кран;3;24,98;large;5;пластик | For input string: "24,98"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Car|BMW;10;85,99;small;10;металева | For input string: "85,99"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Барбі;7;64,87;medium;8;пластик;3 | For input string: "64,87"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Ельза;0;28,99;medium;7;тканина;0 | For input string: "28,99"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Doll|Фея;5;45,78;medium;8;пластик;1 | For input string: "45,78"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Ball|Надувний м'яч;0;50,00;large;8;51,00;плавання | For input string: "50,00"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Ball|Футбольний м'яч;5;78,00;medium;8;55,00;футбол | For input string: "78,00"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService error
+SEVERE: Не вдалося прочитати рядок: Cube|Розумні кубики;0;25,44;medium;4;10 | For input string: "25,44"
+груд. 08, 2025 1:58:41 ПП main.LoggerService sendCriticalEmail
+SEVERE: Не вдалося надіслати email: Couldn't connect to host, port: smtp.gmail.com, 587; timeout -1
+груд. 08, 2025 1:58:41 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: gameroom.txt
+груд. 08, 2025 1:58:41 ПП main.LoggerService info
+INFO: Завантажено GameRoom з файлу: gameroom.txt
